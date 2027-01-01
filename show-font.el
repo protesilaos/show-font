@@ -1,6 +1,6 @@
 ;;; show-font.el --- Show font features in a buffer -*- lexical-binding: t -*-
 
-;; Copyright (C) 2024-2026  Free Software Foundation, Inc.
+;; Copyright (C) 2024-2027  Free Software Foundation, Inc.
 
 ;; Author: Protesilaos <info@protesilaos.com>
 ;; Maintainer: Protesilaos <info@protesilaos.com>
